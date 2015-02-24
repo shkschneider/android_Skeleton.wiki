@@ -32,8 +32,6 @@ Release date: 02-2015
 
 **Author**
 
-ShkSchneider
-
-https://shkschneider.me
+[ShkSchneider](https://shkschneider.me)
 
 https://github.com/shkschneider/android_Skeleton
