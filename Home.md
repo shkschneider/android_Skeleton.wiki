@@ -4,9 +4,6 @@ Current version: **4.0.0**
 
 Release date: 02-2015
 
-Specifications
---------------
-
 **API**
 
 - minSdkVersion [**14**](https://developer.android.com/reference/android/os/Build.VERSION_CODES.html#ICE_CREAM_SANDWICH)
@@ -33,8 +30,7 @@ Specifications
 - [Material Design](http://www.google.com/design/spec/material-design/introduction.html)
 - Makefile
 
-Author
-------
+**Author**
 
 ShkSchneider
 
