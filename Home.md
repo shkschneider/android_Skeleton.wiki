@@ -1,6 +1,3 @@
-Skeleton
-========
-
 > Android library with usefull classes to be used as a "Skeleton" for an application.
 
 Current version: **4.0.0**
