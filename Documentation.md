@@ -609,3 +609,9 @@
   - static boolean back(WebView)
   - static boolean forward(WebView)
   - static String original(WebView)
+
+**android.support.v4.preference**
+_kolavar/android-support-v4-preferencefragment_
+
+- .PreferenceFragment
+- .PreferenceManagerCompat
