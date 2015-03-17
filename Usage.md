@@ -8,7 +8,7 @@ Your Application class MUST extend `SkeletonApplication` or set a global `Contex
 
 You can set the library's DEBUG level to true or false there for example:
 
-    SkeletonApplication.DEBUG = true;
+    SkeletonApplication.DEBUG = BuildConfig.DEBUG;
 
 **Start coding**
 
