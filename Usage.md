@@ -4,11 +4,8 @@ You can clone this repository and modify *app* to get started with a new project
 
 Your Application class MUST extend `SkeletonApplication` or set a global `Context` to it:
 
-    SkeletonApplication.CONTEXT = getApplicationContext();
-
-You can set the library's DEBUG level to true or false there for example:
-
     SkeletonApplication.DEBUG = BuildConfig.DEBUG;
+    SkeletonApplication.CONTEXT = getApplicationContext();
 
 **Start coding**
 
