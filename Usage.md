@@ -6,6 +6,10 @@ Your Application class MUST extend `SkeletonApplication` or set a global `Contex
 
     SkeletonApplication.CONTEXT = getApplicationContext();
 
+You can set the library's DEBUG level to true or false there for example:
+
+    SkeletonApplication.DEBUG = true;
+
 **Start coding**
 
 - Use or extend `SkeletonApplication` for `Application` class.
