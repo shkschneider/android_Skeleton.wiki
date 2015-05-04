@@ -15,8 +15,8 @@
 
 **Uses**
 
-- Gradle 1.1.3
-- [Android Studio 1.1.0](https://developer.android.com/sdk/index.html)
+- [Gradle 1.1.3](http://tools.android.com/tech-docs/new-build-system)
+- [Android Studio 1.2.0](https://developer.android.com/sdk/index.html)
 - [android.support.v7.app.AppCompatActivity](https://developer.android.com/reference/android/support/v7/app/AppCompatActivity.html)
 - [android.support.v7.widget.Toolbar](https://developer.android.com/reference/android/support/v7/widget/Toolbar.html)
 - [android.support.v4.app.Fragment](https://developer.android.com/reference/android/support/v4/app/Fragment.html)
